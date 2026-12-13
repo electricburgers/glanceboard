@@ -23,6 +23,7 @@ main { flex: 1; min-height: 0; width: 100%; max-width: 1400px; margin: 0 auto; }
 .icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(82px, 1fr)); gap: 14px 4px; }
 .icons a { display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 0; font-size: 11px; text-align: center; overflow-wrap: anywhere; }
 .icon { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 18px; background: hsl(var(--hue) 55% 45%); color: #fff; font-size: 20px; font-weight: 700; }
+.icon img { width: 32px; height: 32px; }
 .icons a:hover .icon { filter: brightness(1.15); }
 .empty { color: var(--dim); }
 .editing a.custom .icon { outline: 2px dashed var(--accent); outline-offset: 3px; }

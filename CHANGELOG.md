@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.0 - 2026-12-12 22:08 EST
+
+### Added
+- An SVG icon for each built-in link, in `icons/`.
+
+### Changed
+- App tiles show the icon instead of the first letter. Links added in the browser still show a letter.
+
 ## 1.2.0 - 2026-12-12 21:53 EST
 
 ### Added

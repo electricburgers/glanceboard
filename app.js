@@ -67,8 +67,10 @@ function bookmarks() {
   };
   const titles = () => [...new Set([...groups.map((g) => g.title), ...custom.map((l) => l.group)])];
 
-  const tile = ([label, href], i, link) => {
-    const icon = el("span", { className: "icon", ariaHidden: "true" }, label[0]);
+  const tile = ([label, href, image], i, link) => {
+    // Links added in the browser have no icon file, so they show their first letter.
+    const icon = el("span", { className: "icon", ariaHidden: "true" },
+      image ? el("img", { src: image, alt: "" }) : label[0]);
     icon.style.setProperty("--hue", HUES[i % HUES.length]);
     const a = el("a", { href, target: "_blank", rel: "noopener" }, icon, el("span", {}, label));
     if (link) {
