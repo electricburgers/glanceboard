@@ -2,28 +2,45 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#10121a">
   <title>Glance</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <main id="home">
-    <div class="side">
-      <section><h2>Calendar</h2><div class="card" id="calendar"></div></section>
-      <section><h2>Weather</h2><div class="card" id="weather">Loading…</div></section>
-      <section>
-        <h2>To-do</h2>
-        <div class="card">
-          <form id="todo-form"><input id="todo-input" placeholder="Add a task" autocomplete="off"></form>
-          <ul id="todo-list"></ul>
-        </div>
+<body data-tab="apps">
+  <main>
+    <div class="pane" id="apps"></div>
+    <div id="side">
+      <section class="pane" id="calendar"></section>
+      <section class="pane" id="tasks">
+        <h2>Tasks</h2>
+        <form id="todo-form"><input id="todo-input" placeholder="Add a task" aria-label="Add a task" autocomplete="off"></form>
+        <ul id="todo-list"></ul>
+      </section>
+      <section class="pane" id="about">
+        <h2>About</h2>
+        <p>Glance <strong>1.1.0</strong> · <time datetime="2026-12-12T21:17-05:00">December 12, 2026, 9:17 PM EST</time></p>
+        <h3>What's new</h3>
+        <ul>
+          <li>New layout for phones and tablets, with app icons</li>
+          <li>Search to open a service, or type + to add a task</li>
+          <li>Weather removed</li>
+        </ul>
       </section>
     </div>
-    <div class="full">
-      <section><h2>Bookmarks</h2><div class="card groups" id="bookmarks"></div></section>
-    </div>
   </main>
+
+  <form id="search-form" role="search">
+    <input id="search" placeholder="Search, or + new task" aria-label="Search services, or type + to add a task" autocomplete="off" autocapitalize="off" enterkeyhint="go">
+  </form>
+
+  <nav>
+    <button type="button" data-tab="apps" aria-pressed="true"><b aria-hidden="true">▦</b>Apps</button>
+    <button type="button" data-tab="tasks" aria-pressed="false"><b aria-hidden="true">✓</b>Tasks</button>
+    <button type="button" data-tab="calendar" aria-pressed="false"><b aria-hidden="true">▤</b>Calendar</button>
+    <button type="button" data-tab="about" aria-pressed="false"><b aria-hidden="true">ⓘ</b>About</button>
+  </nav>
 
   <script src="app.js"></script>
 </body>

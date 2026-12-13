@@ -1,38 +1,68 @@
 :root {
-  --bg: hsl(240, 8%, 9%);
-  --card: hsl(240, 8%, 11%);
-  --line: hsl(240, 8%, 17%);
-  --text: hsl(240, 8%, 80%);
-  --dim: hsl(240, 8%, 52%);
-  --accent: hsl(43, 50%, 70%);
+  --bg: #10121a;
+  --card: #1c1f2b;
+  --text: #eef0f6;
+  --dim: #8b91a5;
+  --accent: #8ab4ff;
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
-body { margin: 0 auto; max-width: 1600px; padding: 16px; background: var(--bg); color: var(--text); font: 14px/1.5 ui-monospace, "JetBrains Mono", Menlo, monospace; }
+[hidden] { display: none !important; }
+body { display: flex; flex-direction: column; height: 100vh; height: 100dvh; margin: 0; padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left); background: var(--bg); color: var(--text); font: 15px/1.4 system-ui, sans-serif; }
 a { color: inherit; text-decoration: none; }
-a:hover { color: var(--accent); }
-h2 { margin: 0 0 8px; font-size: 12px; font-weight: 500; text-transform: uppercase; color: var(--dim); }
+button, input { font: inherit; color: inherit; }
+button { background: none; border: 0; cursor: pointer; }
+h2 { margin: 0 0 10px; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--dim); }
 ul { list-style: none; margin: 0; padding: 0; }
-.card { padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; }
-section { margin-bottom: 20px; }
 
-#home { display: grid; grid-template-columns: 300px 1fr; gap: 20px; align-items: start; }
-@media (max-width: 800px) { #home { grid-template-columns: 1fr; } .full { order: -1; } }
+main { flex: 1; min-height: 0; width: 100%; max-width: 1400px; margin: 0 auto; }
+.pane { padding: 16px; }
+#apps, #side { height: 100%; overflow-y: auto; }
 
-.groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 20px; }
-.groups h3 { margin: 0 0 6px; font-size: 14px; color: var(--accent); }
-.groups li { padding: 2px 0; }
-.meta { font-size: 12px; color: var(--dim); }
+#apps section { margin-bottom: 20px; }
+.icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(82px, 1fr)); gap: 14px 4px; }
+.icons a { display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 0; font-size: 11px; text-align: center; overflow-wrap: anywhere; }
+.icon { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 18px; background: hsl(var(--hue) 55% 45%); color: #fff; font-size: 20px; font-weight: 700; }
+.icons a:hover .icon { filter: brightness(1.15); }
+.empty { color: var(--dim); }
 
+.days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px 0; max-width: 420px; text-align: center; }
+.days div { padding: 6px 0; border-radius: 8px; }
+.days .head { color: var(--dim); font-size: 12px; }
+.days .today { background: var(--accent); color: var(--bg); font-weight: 700; }
 
-#calendar .month { margin-bottom: 8px; color: var(--accent); }
-#calendar .days { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; }
-#calendar .head { color: var(--dim); font-size: 12px; }
-#calendar .today { background: var(--accent); color: var(--bg); border-radius: 4px; }
-
-.temp { font-size: 28px; }
-
-#todo-input { width: 100%; padding: 6px 8px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 4px; font: inherit; }
-#todo-list li { display: flex; align-items: center; gap: 8px; padding-top: 8px; }
-#todo-list span { flex: 1; overflow-wrap: anywhere; }
+/* 16px stops iOS from zooming in on focus */
+input:not([type=checkbox]) { width: 100%; min-height: 48px; padding: 0 16px; background: var(--card); border: 1px solid #ffffff1a; border-radius: 14px; font-size: 16px; }
+#todo-list li { display: flex; align-items: center; gap: 4px; }
+#todo-list label { flex: 1; display: flex; align-items: center; gap: 12px; min-width: 0; min-height: 48px; overflow-wrap: anywhere; }
+#todo-list input { width: 22px; height: 22px; flex: none; accent-color: var(--accent); }
 #todo-list input:checked + span { color: var(--dim); text-decoration: line-through; }
-#todo-list button { background: none; border: 0; color: var(--dim); cursor: pointer; }
+#todo-list button { width: 44px; height: 44px; flex: none; color: var(--dim); }
+
+#search-form { width: 100%; max-width: 1400px; margin: 0 auto; padding: 8px 12px; }
+#search { border-radius: 28px !important; }
+
+nav { display: flex; gap: 4px; padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); background: var(--card); }
+nav button { flex: 1; min-height: 52px; border-radius: 16px; color: var(--dim); font-size: 12px; }
+nav button b { display: block; font-size: 20px; line-height: 1.2; }
+nav button[aria-pressed=true] { background: #2b3350; color: var(--accent); }
+
+#about { color: var(--dim); font-size: 13px; }
+#about p { margin: 0 0 12px; }
+#about h3 { margin: 0 0 6px; font-size: 13px; color: var(--text); }
+#about ul { list-style: disc; padding-left: 18px; }
+
+/* Phone: one pane at a time, picked by the bottom tabs */
+@media (max-width: 599px) {
+  [data-tab=apps] #side, body:not([data-tab=apps]) #apps,
+  [data-tab=tasks] #side > :not(#tasks), [data-tab=calendar] #side > :not(#calendar),
+  [data-tab=about] #side > :not(#about) { display: none; }
+}
+
+/* Tablet and up: everything side by side, no tabs */
+@media (min-width: 600px) {
+  main { display: grid; grid-template-columns: 1fr 300px; grid-template-rows: minmax(0, 1fr); }
+  #side { border-left: 1px solid var(--card); }
+  nav { display: none; }
+  #search-form { padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
+}
