@@ -1,0 +1,11 @@
+# glanceboard
+
+A static version of my [Glance](https://github.com/glanceapp/glance) dashboard, hosted on GitHub Pages.
+
+- Edit links and weather location in `config.json`, then push.
+- To-dos are stored in the browser, so they don't sync between devices.
+- The `192.168.0.13` links only work on the home network.
+
+Preview locally:
+
+    python3 -m http.server 8000

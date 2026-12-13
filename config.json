@@ -1,0 +1,46 @@
+{
+  "groups": [
+    {
+      "title": "Arr",
+      "links": [
+        ["Sonarr", "http://192.168.0.13:8989/"],
+        ["Radarr", "http://192.168.0.13:7878/"],
+        ["Prowlarr", "http://192.168.0.13:9696/search"],
+        ["Bazarr", "http://192.168.0.13:6767/"],
+        ["Seerr", "http://192.168.0.13:5055/"],
+        ["Cleanuparr", "http://192.168.0.13:11011/"],
+        ["Maintainerr", "http://192.168.0.13:6246/"],
+        ["Transmission", "http://192.168.0.13:9191/transmission/web/"],
+        ["Jellyfin", "http://192.168.0.13:8096/"]
+      ]
+    },
+    {
+      "title": "Homelab",
+      "links": [
+        ["Arcane", "http://192.168.0.13:3552/dashboard"],
+        ["Audiobookshelf", "http://192.168.0.13:13378/"],
+        ["Jellystat", "http://192.168.0.13:3008/"],
+        ["Romm", "http://192.168.0.13:3007/"],
+        ["BentoPDF", "http://192.168.0.13:3009/"]
+      ]
+    },
+    {
+      "title": "Books",
+      "links": [
+        ["KoInsight", "http://192.168.0.13:3000/books"],
+        ["KOReader Remote", "http://192.168.0.13:8090/"],
+        ["Shelfmark", "http://192.168.0.13:8084/"]
+      ]
+    },
+    {
+      "title": "Trivia",
+      "links": [
+        ["Scorekeeper", "https://electricburgers.github.io/scorekeeper/"],
+        ["Timer Game", "https://electricburgers.github.io/timer-game/"],
+        ["Bingo", "https://electricburgers.github.io/bingo2/"],
+        ["Game Submission", "https://app.jotform.com/261954293403156"]
+      ]
+    }
+  ],
+  "weather": { "name": "Hopatcong", "latitude": 40.93288, "longitude": -74.65933 }
+}
