@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0 - 2026-12-12 21:53 EST
+
+### Added
+- "+ Add link" to add your own links in the browser, and "Edit my links" to change or delete them.
+- Quizbank, NAS Reborn, Wordpass and Trivia Revolution links.
+
 ## 1.1.0 - 2026-12-12 21:17 EST
 
 ### Added

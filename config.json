@@ -21,7 +21,9 @@
         ["Audiobookshelf", "http://192.168.0.13:13378/"],
         ["Jellystat", "http://192.168.0.13:3008/"],
         ["Romm", "http://192.168.0.13:3007/"],
-        ["BentoPDF", "http://192.168.0.13:3009/"]
+        ["BentoPDF", "http://192.168.0.13:3009/"],
+        ["NAS Reborn", "http://192.168.0.132/"],
+        ["Wordpass", "https://electricburgers.github.io/wordpass/"]
       ]
     },
     {
@@ -38,7 +40,9 @@
         ["Scorekeeper", "https://electricburgers.github.io/scorekeeper/"],
         ["Timer Game", "https://electricburgers.github.io/timer-game/"],
         ["Bingo", "https://electricburgers.github.io/bingo2/"],
-        ["Game Submission", "https://app.jotform.com/261954293403156"]
+        ["Game Submission", "https://app.jotform.com/261954293403156"],
+        ["Quizbank", "http://192.168.0.13:8485/#/bank"],
+        ["Trivia Revolution", "https://imginn.com/triviarevolution/"]
       ]
     }
   ]

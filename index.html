@@ -20,12 +20,11 @@
       </section>
       <section class="pane" id="about">
         <h2>About</h2>
-        <p>Glance <strong>1.1.0</strong> · <time datetime="2026-12-12T21:17-05:00">December 12, 2026, 9:17 PM EST</time></p>
+        <p>Glance <strong>1.2.0</strong> · <time datetime="2026-12-12T21:53-05:00">December 12, 2026, 9:53 PM EST</time></p>
         <h3>What's new</h3>
         <ul>
-          <li>New layout for phones and tablets, with app icons</li>
-          <li>Search to open a service, or type + to add a task</li>
-          <li>Weather removed</li>
+          <li>Add your own links with + Add link, then edit or delete them</li>
+          <li>New: Quizbank, NAS Reborn, Wordpass and Trivia Revolution</li>
         </ul>
       </section>
     </div>
@@ -34,6 +33,21 @@
   <form id="search-form" role="search">
     <input id="search" placeholder="Search, or + new task" aria-label="Search services, or type + to add a task" autocomplete="off" autocapitalize="off" enterkeyhint="go">
   </form>
+
+  <dialog id="link-dialog" aria-labelledby="link-title">
+    <form id="link-form">
+      <h2 id="link-title">Add link</h2>
+      <label>Name<input name="name" required autocomplete="off"></label>
+      <label>Address<input name="url" required inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+      <label>Group<input name="group" list="link-groups" placeholder="My links" autocomplete="off"></label>
+      <datalist id="link-groups"></datalist>
+      <div class="actions">
+        <button type="button" id="link-delete">Delete</button>
+        <button type="button" id="link-cancel">Cancel</button>
+        <button type="submit" class="primary">Save</button>
+      </div>
+    </form>
+  </dialog>
 
   <nav>
     <button type="button" data-tab="apps" aria-pressed="true"><b aria-hidden="true">▦</b>Apps</button>

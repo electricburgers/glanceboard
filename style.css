@@ -25,6 +25,17 @@ main { flex: 1; min-height: 0; width: 100%; max-width: 1400px; margin: 0 auto; }
 .icon { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 18px; background: hsl(var(--hue) 55% 45%); color: #fff; font-size: 20px; font-weight: 700; }
 .icons a:hover .icon { filter: brightness(1.15); }
 .empty { color: var(--dim); }
+.editing a.custom .icon { outline: 2px dashed var(--accent); outline-offset: 3px; }
+
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.actions button { min-height: 44px; padding: 0 16px; border: 1px solid #ffffff1a; border-radius: 22px; }
+.actions .primary { background: var(--accent); color: var(--bg); font-weight: 700; }
+dialog { width: min(420px, calc(100% - 24px)); padding: 20px; background: var(--bg); color: var(--text); border: 1px solid #ffffff1a; border-radius: 20px; }
+dialog::backdrop { background: #000a; }
+dialog label { display: block; margin-bottom: 12px; color: var(--dim); font-size: 13px; }
+dialog input { display: block; margin-top: 4px; color: var(--text); }
+dialog .actions { justify-content: flex-end; }
+#link-delete { margin-right: auto; color: #ff8a8a; }
 
 .days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px 0; max-width: 420px; text-align: center; }
 .days div { padding: 6px 0; border-radius: 8px; }
